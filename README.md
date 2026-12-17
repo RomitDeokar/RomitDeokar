@@ -16,9 +16,9 @@
 </p>
 
 <p align="center">
-  <kbd><a href="#-about-me">about.txt</a></kbd> ·
+  <kbd><a href="#%E2%80%8D-about-me">about.txt</a></kbd> ·
   <kbd><a href="#-pinkamp--on-the-playlist">pinkamp.exe</a></kbd> ·
-  <kbd><a href="#-tech-stack">toolbox</a></kbd> ·
+  <kbd><a href="#%EF%B8%8F-tech-stack">toolbox</a></kbd> ·
   <kbd><a href="#-github-stats">stats</a></kbd> ·
   <kbd><a href="#-connect-with-me">contact</a></kbd>
 </p>
