@@ -1,4 +1,4 @@
-# ♡ Romit's pink homepage
+# ♡ Romit's homepage
 
 <p align="center">
   <img src="assets/pink-homepage.gif" width="844" alt="Romit Deokar's pink retro browser window, with a little pixel bunny and twinkling stars." />
